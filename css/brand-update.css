@@ -11,10 +11,10 @@
   --color-primary-faint: rgba(0, 190, 122, 0.1);
   --color-accent-purple-deep: #4906ad;
   --color-accent-purple-faint: rgba(73, 6, 173, 0.18);
-  --color-accent-magenta: #a05cff;
-  --color-accent-magenta-soft: #c9a6ff;
-  --color-accent-magenta-glow: rgba(160, 92, 255, 0.25);
-  --color-accent-magenta-faint: rgba(160, 92, 255, 0.1);
+  --color-accent-magenta: #f814bd;
+  --color-accent-magenta-soft: #fa79d9;
+  --color-accent-magenta-glow: rgba(248, 20, 189, 0.25);
+  --color-accent-magenta-faint: rgba(248, 20, 189, 0.1);
 }
 
 .brand-lockup {
@@ -33,7 +33,7 @@
   background:
     url("../images/asteroid-type-texture.png") 0 42% / 240px 360px repeat,
     linear-gradient(155deg, transparent 20%, rgba(233,181,255,.15) 37%, transparent 44%, rgba(26,0,58,.13) 61%, transparent 74%),
-    linear-gradient(105deg, #6a0fe0 0%, #7a1fe8 28%, #8c35f0 52%, #a056fa 76%, #b37aff 100%);
+    linear-gradient(105deg, #7808e4 0%, #8d0bea 24%, #bb15e5 47%, #e91acb 68%, #f814bd 88%, #f814bd 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -50,7 +50,7 @@
   filter: none;
 }
 .hero--static .hero__display-line--accent::after {
-  background: linear-gradient(90deg, #4906ad, #a05cff 50%, #00ca83);
+  background: linear-gradient(90deg, #4906ad, #f814bd 50%, #00ca83);
   opacity: 0.7;
 }
 .btn--primary {
@@ -82,8 +82,8 @@
   --color-primary: #00764c;
   --color-primary-deep: #006440;
   --color-primary-soft: #005739;
-  --color-accent-magenta: #6a2fd0;
-  --color-accent-magenta-soft: #5a23b8;
+  --color-accent-magenta: #a31980;
+  --color-accent-magenta-soft: #8a136e;
 }
 .tcard__idx,
 .tcard__label,
@@ -97,14 +97,14 @@
   background-image:
     url("../images/asteroid-type-texture.png"),
     linear-gradient(155deg, transparent 20%, rgba(233,181,255,.09) 37%, transparent 44%, rgba(26,0,58,.1) 61%, transparent 74%),
-    linear-gradient(105deg, #4906ad 0%, #6209c9 24%, #8f0dc5 47%, #6a2fd0 75%, #b01388 100%);
+    linear-gradient(105deg, #4906ad 0%, #6209c9 24%, #8f0dc5 47%, #a31980 75%, #b01388 100%);
 }
 [data-theme="light"] .hero--static .hero__display-line--accent {
   background-image: linear-gradient(173deg, #007149 0%, #008456 38%, #007149 48%, #00603d 100%);
   filter: none;
 }
 [data-theme="light"] .hero--static .hero__display-line--accent::after {
-  background: linear-gradient(90deg, #4906ad, #6a2fd0 50%, #007149);
+  background: linear-gradient(90deg, #4906ad, #a31980 50%, #007149);
 }
 [data-theme="light"] .btn--primary,
 [data-theme="light"] .btn--primary:hover { color: #031c11; }
@@ -153,7 +153,7 @@
   left: -1px;
   width: 2px;
   border-radius: var(--radius-full);
-  background: linear-gradient(180deg, #4906ad 0%, #a05cff 50%, #00ca83 100%);
+  background: linear-gradient(180deg, #4906ad 0%, #f814bd 50%, #00ca83 100%);
 }
 .definition__term {
   display: flex;
@@ -221,4 +221,4 @@
 [data-theme="light"] .definition__word { color: #0b1410; }
 [data-theme="light"] .definition__phonetic,
 [data-theme="light"] .definition__senses li { color: #3d4f48; }
-[data-theme="light"] .definition::before { background: linear-gradient(180deg, #4906ad 0%, #6a2fd0 50%, #007149 100%); }
+[data-theme="light"] .definition::before { background: linear-gradient(180deg, #4906ad 0%, #a31980 50%, #007149 100%); }
