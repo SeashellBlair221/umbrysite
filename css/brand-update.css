@@ -222,3 +222,13 @@
 [data-theme="light"] .definition__phonetic,
 [data-theme="light"] .definition__senses li { color: #3d4f48; }
 [data-theme="light"] .definition::before { background: linear-gradient(180deg, #4906ad 0%, #a31980 50%, #007149 100%); }
+
+/* Staff photos: natural color, no pink/green tint */
+.about__portrait-glow { display: none; }
+.about__portrait-frame::after { display: none; }
+.about__portrait-frame {
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: 0 30px 60px -25px rgba(0, 0, 0, 0.65);
+}
+.about__portrait-frame img { filter: none; }
+[data-theme="light"] .about__portrait-frame { border: 1px solid rgba(11, 20, 16, 0.10); }
