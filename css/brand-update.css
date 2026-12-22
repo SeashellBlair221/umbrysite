@@ -223,12 +223,19 @@
 [data-theme="light"] .definition__senses li { color: #3d4f48; }
 [data-theme="light"] .definition::before { background: linear-gradient(180deg, #4906ad 0%, #a31980 50%, #007149 100%); }
 
-/* Staff photos: natural color, no pink/green tint */
-.about__portrait-glow { display: none; }
-.about__portrait-frame::after { display: none; }
-.about__portrait-frame {
-  border: 1px solid rgba(255, 255, 255, 0.10);
-  box-shadow: 0 30px 60px -25px rgba(0, 0, 0, 0.65);
+/* Leadership: text cards, no photos */
+.leadership__card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8) var(--space-4);
+  border: 1px solid rgba(0, 207, 136, 0.18);
+  border-radius: var(--radius-lg);
+  background: rgba(10, 18, 16, 0.6);
 }
-.about__portrait-frame img { filter: none; }
-[data-theme="light"] .about__portrait-frame { border: 1px solid rgba(11, 20, 16, 0.10); }
+.leadership__card .leadership__cap { margin-top: 0; }
+.leadership__card .about__portrait-name { font-size: var(--text-lg); }
+[data-theme="light"] .leadership__card {
+  background: #ffffff;
+  border-color: rgba(11, 20, 16, 0.10);
+}
